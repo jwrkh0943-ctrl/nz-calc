@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en-NZ" data-site="nz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KiwiSaver calculator 2026–27: 3.5% contribution and take-home pay</title>
+<meta name="description" content="From 1 April 2026 KiwiSaver takes 3.5% of your pay and your employer matches it. Work out PAYE, the ACC levy, your KiwiSaver deduction, your employer's contribution, the government top-up and what the 4% step in 2028 will cost. Free, browser-only.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/nz-calc/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<meta name="theme-color" content="#00247d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KiwiSaver Pay Lab">
+<meta property="og:title" content="KiwiSaver 2026–27: what 3.5% takes from your pay and what your employer adds">
+<meta property="og:description" content="The default contribution goes from 3% to 3.5% on 1 April 2026, then to 4% on 1 April 2028. See the payslip line by line, the ESCT your employer pays, the government's 25 cents and your net pay.">
+<meta property="og:url" content="https://jwrkh0943-ctrl.github.io/nz-calc/">
+<meta property="og:locale" content="en_NZ">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300247d'/%3E%3Ctext x='32' y='44' font-size='25' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3ENZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+:root{--brand:#00247d;--brand-dark:#00247d;--accent:#c8102e;--accent-soft:#fdeef0}
+@media (prefers-color-scheme:dark){:root{--brand:#9db7e8;--brand-dark:#7f9dd8;--accent:#ffb3bd;--accent-soft:#2b1418}}
+@media(max-width:420px){
+  .result-tbl{font-size:12.4px}
+  .result-tbl th,.result-tbl td{padding:8px 4px}
+  .result-tbl small{font-size:10.6px}
+  .result-tbl td.r{white-space:nowrap}
+  .kpi dd{font-size:16px}
+}
+
+@media(max-width:560px){
+  .result-tbl{table-layout:fixed}
+  .result-tbl th,.result-tbl td{overflow-wrap:anywhere;word-break:break-word}
+  .result-tbl td.r{white-space:normal}
+  .tbl-wrap .srctbl{min-width:480px;font-size:12.4px}
+  .tbl-wrap .srctbl th,.tbl-wrap .srctbl td{padding:7px 6px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"KiwiSaver take-home pay calculator (New Zealand, 2026–27)",
+  "url":"https://jwrkh0943-ctrl.github.io/nz-calc/",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Any browser",
+  "inLanguage":"en-NZ",
+  "isAccessibleForFree":true,
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"NZD"},
+  "description":"Calculates New Zealand PAYE, the ACC earners' levy, student loan repayments, the KiwiSaver employee deduction at 3%, 3.5%, 4% or a chosen rate, the matching employer contribution after ESCT, and the government contribution, then shows net pay and the 2028 4% step.",
+  "featureList":["PAYE at the 2026–27 rates including the ACC earners' levy","KiwiSaver employee and employer rates at 3.5% from 1 April 2026","ESCT on the employer contribution at the correct tier","Temporary rate reduction at 3%","Government contribution of 25 cents per dollar up to $260.72","The 4% step from 1 April 2028"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"KiwiSaver Pay Lab","item":"https://jwrkh0943-ctrl.github.io/nz-calc/"},
+    {"@type":"ListItem","position":2,"name":"KiwiSaver take-home pay calculator","item":"https://jwrkh0943-ctrl.github.io/nz-calc/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"When does the KiwiSaver rate go up?","acceptedAnswer":{"@type":"Answer","text":"The default employee and employer contribution rises from 3% to 3.5% on 1 April 2026, and from 3.5% to 4% on 1 April 2028. The change was made by the Taxation (Budget Measures) Act 2025."}},
+    {"@type":"Question","name":"Do I have to do anything on 1 April 2026?","acceptedAnswer":{"@type":"Answer","text":"No. If you are on the default 3% rate your employer deducts 3.5% from the first payday on or after 1 April 2026. If your pay period straddles 1 April, the whole pay is deducted at the new rate. If you already contribute more than 3%, your own rate does not change, but an employer contributing 3% must move to 3.5%."}},
+    {"@type":"Question","name":"Can I stay at 3%?","acceptedAnswer":{"@type":"Answer","text":"Yes. From 1 February 2026 you can apply to Inland Revenue for a temporary rate reduction of between 92 days and 12 months, then renew it as often as you like. Your employer may choose to match the reduction at 3%, but does not have to."}},
+    {"@type":"Question","name":"How much does the government add?","acceptedAnswer":{"@type":"Answer","text":"From 1 July 2025 the government adds 25 cents for every dollar you contribute, up to $260.72 a year. To get the maximum you must contribute at least $1,042.86 between 1 July and 30 June. You qualify if you are aged 16 to 65 and your taxable income is $180,000 or less; higher earners get nothing."}},
+    {"@type":"Question","name":"Is the employer contribution taxed?","acceptedAnswer":{"@type":"Answer","text":"Yes. Employer superannuation contribution tax (ESCT) is deducted from the employer's contribution before it reaches your fund. The rate follows tiers from 10.5% to 39% based on your pay plus the employer contribution, so the fund receives less than the headline 3.5%."}},
+    {"@type":"Question","name":"Does KiwiSaver come out before or after tax?","acceptedAnswer":{"@type":"Answer","text":"Your KiwiSaver contribution is calculated on your gross pay and deducted after PAYE and the ACC levy. It does not reduce your taxable income, so it does not lower your PAYE."}},
+    {"@type":"Question","name":"What about 16 and 17 year olds?","acceptedAnswer":{"@type":"Answer","text":"From 1 April 2026 employers must contribute 3.5% for employees aged 16 and 17 who are KiwiSaver members. They already qualify for the government contribution from 1 July 2025."}},
+    {"@type":"Question","name":"What is the ACC earners' levy in 2026–27?","acceptedAnswer":{"@type":"Answer","text":"It is 1.75% of earnings up to $156,641 for the year from 1 April 2026, a maximum of $2,741.22. It is collected through PAYE, so the PAYE figure on this page includes it."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calc">Skip to the calculator</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">NZ</span><span class="full">KiwiSaver Pay Lab</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#calc" aria-current="page">Calculator</a>
+      <a href="#change" class="opt">What changes</a>
+      <a href="#rules" class="opt">Rules</a>
+      <a href="#faq">FAQ</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <section class="hero">
+    <span class="eyebrow"><span class="dot"></span>Default rate 3.5% from 1 April 2026</span>
+    <h1>KiwiSaver now takes <span class="hl">3.5% of your pay</span>. Your employer must add the same. Here is every line of the payslip.</h1>
+    <p class="lede">The default contribution rose from 3% to 3.5% on 1 April 2026 and goes to 4% on 1 April 2028. Put in your salary to see PAYE, the ACC levy, your deduction, your employer's contribution after ESCT, the government's 25 cents — and what actually reaches your bank account.</p>
+    <div class="hero-meta">
+      <span>✅ Rates checked 4 December 2026</span>
+      <span>🔒 Nothing leaves your browser</span>
+      <span>$ NZD · weekly, fortnightly or monthly pay</span>
+    </div>
+  </section>
+
+  <div class="answer" id="answer" aria-live="polite">
+    <div class="big"><small>Take-home pay per month</small><span id="ansNet">$0</span></div>
+    <div class="txt" id="ansText">Enter your salary to see your net pay and the total going into KiwiSaver.</div>
+  </div>
+
+  <section class="section" id="calc">
+    <h2>Your payslip and your fund</h2>
+    <p class="sub">2026–27 tax year (1 April 2026 to 31 March 2027). KiwiSaver at the 3.5% default.</p>
+
+    <div class="calc-wrap">
+      <div class="card calc-card">
+        <h2>Your details</h2>
+        <p class="calc-sub">Use gross salary before tax. Overtime and bonuses are included in PAYE when they are paid.</p>
+
+        <div class="field">
+          <label for="salary">Gross salary <span class="hint">per year</span></label>
+          <div class="input-row"><input id="salary" type="number" inputmode="decimal" min="0" step="1000" value="70000"><span class="unit">$ / year</span></div>
+          <div class="chips" data-target="salary">
+            <button class="chip" data-v="55000" type="button">$55k</button>
+            <button class="chip" data-v="70000" type="button">$70k</button>
+            <button class="chip" data-v="95000" type="button">$95k</button>
+            <button class="chip" data-v="130000" type="button">$130k</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="freq">How often you are paid</label>
+          <div class="input-row"><select id="freq">
+            <option value="52">Weekly (52 pays)</option>
+            <option value="26">Fortnightly (26 pays)</option>
+            <option value="12" selected>Monthly (12 pays)</option>
+            <option value="1">Annually</option>
+          </select></div>
+        </div>
+
+        <div class="field">
+          <label for="age">Your age</label>
+          <div class="input-row"><input id="age" type="number" inputmode="numeric" min="15" max="80" step="1" value="35"><span class="unit">years</span></div>
+          <div class="field-note">Employer contributions apply from age 16 up to 65. The government contribution runs from 16 to 65.</div>
+        </div>
+
+        <div class="field">
+          <label for="empRate">Your contribution rate</label>
+          <div class="input-row"><select id="empRate">
+            <option value="0.03">3% — temporary rate reduction</option>
+            <option value="0.035" selected>3.5% — default from 1 April 2026</option>
+            <option value="0.04">4%</option>
+            <option value="0.06">6%</option>
+            <option value="0.08">8%</option>
+            <option value="0.1">10%</option>
+          </select></div>
+          <div class="field-note">The 3% option needs an approved temporary rate reduction from Inland Revenue (92 days to 12 months).</div>
+        </div>
+
+        <div class="field">
+          <label for="erRate">Your employer's contribution</label>
+          <div class="input-row"><select id="erRate">
+            <option value="match" selected>Match my rate (minimum 3.5%)</option>
+            <option value="0.035">3.5% — compulsory minimum</option>
+            <option value="0.04">4% — the 2028 rate</option>
+            <option value="0.03">3% — matching my temporary reduction</option>
+          </select></div>
+          <div class="field-note">The compulsory employer contribution is 3.5% from 1 April 2026. An employer may match a 3% temporary reduction but does not have to.</div>
+        </div>
+
+        <label class="check" for="sl"><input id="sl" type="checkbox"><span>I am repaying a student loan<small>12% of pay above $24,128 in the 2026–27 year.</small></span></label>
+
+        <div class="actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">Copy my numbers</button>
+          <button class="btn btn-ghost" id="resetBtn" type="button">Reset</button>
+        </div>
+        <p class="field-note" style="margin-top:10px">Runs entirely in this tab. No account, no upload.</p>
+      </div>
+
+      <div class="card result-card" id="nzResult">
+        <div class="result-head">
+          <div class="rh-label">Lands in your bank account</div>
+          <div class="rh-value" id="bigNet">$0</div>
+          <div class="rh-sub" id="bigSub">per month, after PAYE, ACC and KiwiSaver</div>
+          <span class="rh-pill" id="bigPill">—</span>
+        </div>
+        <div class="result-body">
+          <ul class="kpis">
+            <li class="kpi"><dt>Your KiwiSaver</dt><dd id="kEmp">—</dd></li>
+            <li class="kpi"><dt>Employer adds (after ESCT)</dt><dd id="kEr">—</dd></li>
+            <li class="kpi"><dt>Government adds</dt><dd id="kGov">—</dd></li>
+            <li class="kpi"><dt>Total into your fund</dt><dd id="kTot">—</dd></li>
+          </ul>
+
+          <table class="result-tbl">
+            <thead><tr><th>Deduction</th><th class="r" id="thPer">Per month</th><th class="r">Per year</th></tr></thead>
+            <tbody>
+              <tr><td>PAYE income tax<small>includes the ACC earners' levy</small></td><td class="r" id="rPayePer">—</td><td class="r" id="rPayeYr">—</td></tr>
+              <tr><td>ACC earners' levy at 1.75%<small>on earnings up to $156,641</small></td><td class="r" id="rAccPer">—</td><td class="r" id="rAccYr">—</td></tr>
+              <tr><td>KiwiSaver — your share</td><td class="r" id="rKsPer">—</td><td class="r" id="rKsYr">—</td></tr>
+              <tr id="rowSl"><td>Student loan repayment at 12%</td><td class="r" id="rSlPer">—</td><td class="r" id="rSlYr">—</td></tr>
+              <tr class="total"><td>Total deducted</td><td class="r" id="rTotPer">—</td><td class="r" id="rTotYr">—</td></tr>
+              <tr class="total"><td>Net pay</td><td class="r" id="rNetPer">—</td><td class="r" id="rNetYr">—</td></tr>
+            </tbody>
+          </table>
+
+          <table class="result-tbl">
+            <thead><tr><th>Money into KiwiSaver</th><th class="r">Per year</th><th class="r">Share of gross</th></tr></thead>
+            <tbody>
+              <tr><td>You</td><td class="r" id="fEmp">—</td><td class="r" id="fEmpPct">—</td></tr>
+              <tr><td>Your employer before ESCT</td><td class="r" id="fErGross">—</td><td class="r" id="fErPct">—</td></tr>
+              <tr><td>ESCT deducted at <span id="esctRateTxt">—</span></td><td class="r" id="fEsct">—</td><td class="r">—</td></tr>
+              <tr><td>Your employer after ESCT</td><td class="r" id="fErNet">—</td><td class="r">—</td></tr>
+              <tr><td>Government contribution</td><td class="r" id="fGov">—</td><td class="r">—</td></tr>
+              <tr class="total"><td>Total credited to your fund</td><td class="r" id="fTotal">—</td><td class="r" id="fTotalPct">—</td></tr>
+            </tbody>
+          </table>
+
+          <div class="callout" id="rateNote">Rate check appears here.</div>
+        </div>
+        <div class="result-foot"><span>Tax year 2026–27</span><span>PAYE, ACC 1.75%, KiwiSaver 3.5%</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="change">
+    <div class="prose">
+      <h2>The rate ladder: 3% → 3.5% → 4%</h2>
+      <p>The default rate is set by statute, not by your fund provider. It applies to employees who have not chosen a different rate, and the employer's compulsory contribution moves with it.</p>
+      <div class="tbl-wrap">
+        <table class="srctbl">
+          <thead><tr><th>Period</th><th class="r">You</th><th class="r">Employer</th><th class="r">State top-up</th><th class="r">Total</th></tr></thead>
+          <tbody>
+            <tr><td>Until 31 March 2026</td><td class="r">3%</td><td class="r">3%</td><td class="r">25c per $1, max $260.72</td><td class="r">6% + top-up</td></tr>
+            <tr><td>1 April 2026 – 31 March 2028</td><td class="r">3.5%</td><td class="r">3.5%</td><td class="r">25c per $1, max $260.72</td><td class="r">7% + top-up</td></tr>
+            <tr><td>From 1 April 2028</td><td class="r">4%</td><td class="r">4%</td><td class="r">25c per $1, max $260.72</td><td class="r">8% + top-up</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>On a $70,000 salary the 0.5 percentage point increase takes an extra $350 a year from your pay and adds an extra $350 from your employer before ESCT. The 2028 step to 4% adds another $350 each.</p>
+
+      <h3>What changed in 2025</h3>
+      <p>Budget 2025 did more than raise the rate. The government contribution was halved from 50 cents to 25 cents per dollar and capped at $260.72 (it was $521.43), and members with taxable income above $180,000 stopped qualifying. The employer contribution was extended to 16 and 17 year olds. A temporary rate reduction was created so members could stay at 3%.</p>
+
+      <h3>The $180,000 line</h3>
+      <p>The government contribution is not a rebate on tax. It is a flat top-up paid into the fund after 30 June, and it disappears entirely above $180,000 of taxable income — even if you contribute the maximum. For someone on $70,000, a $2,450 contribution attracts only $260.72, an effective return of about 10.6% rather than 25%, because the cap bites long before the end of the year.</p>
+
+      <div class="formula">Government contribution = 25% × your contributions, capped at $260.72
+Full top-up needs $1,042.86 of your own money in the year to 30 June</div>
+
+      <h3>Your employer's 3.5% is not all yours</h3>
+      <p>ESCT is withheld from the employer's contribution. On a $70,000 salary the employer pays $2,450 gross and, at the 30% tier, $735 goes to Inland Revenue, leaving $1,715 for the fund. The tier is set from your pay plus the employer contribution, and it can differ from your own marginal PAYE rate.</p>
+    </div>
+  </section>
+
+  <section class="section" id="rules">
+    <div class="prose">
+      <h2>Rules that catch people out</h2>
+
+      <h3>A temporary reduction is not permanent</h3>
+      <p>You can apply to Inland Revenue for a reduction to 3% for 92 days to 12 months, and renew it without limit. Your employer can match it, but is not obliged to. When the reduction ends your rate returns to the default — which will be 4% from April 2028.</p>
+
+      <h3>The first payday after 1 April is charged in full</h3>
+      <p>If a pay period covers both March and April 2026, the whole payment is deducted at 3.5%. There is no apportionment by day. The same applies to the 2028 step.</p>
+
+      <h3>Contributions are on gross pay, not taxable pay</h3>
+      <p>KiwiSaver is calculated on gross salary or wages before PAYE. It does not reduce your taxable income, so it does not lower your PAYE or ACC levy. Salary sacrifice arrangements are different again and are taxed under the employer contribution rules.</p>
+
+      <h3>65 is the cut-off for most of the free money</h3>
+      <p>Employer contributions stop at 65 and the government contribution stops at 65. You can keep contributing voluntarily, and the fund stays invested, but nobody else adds to it.</p>
+
+      <h3>Student loan repayments come on top</h3>
+      <p>Repayments are 12% of pay above $24,128 in the 2026–27 year and are deducted after PAYE but alongside KiwiSaver. On a $70,000 salary that is $5,504.64 a year, which is often the difference between a manageable and an uncomfortable payslip.</p>
+
+      <h3>What this page does not do</h3>
+      <p>It uses annual figures divided by the number of pays. Payroll software applies pay-period tables and rounds each pay, so individual payslips can differ by a few dollars. It also ignores allowances, benefits, overtime, multiple jobs, the in-work tax credit and any opt-out. Use it as a planning figure, not as a substitute for your payslip.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="prose">
+      <h2>Questions people ask</h2>
+      <div class="faq">
+        <details><summary>How much is KiwiSaver in 2026?</summary><p>3.5% of gross pay from 1 April 2026 for employees on the default rate, matched by 3.5% from the employer. The employer's share is reduced by ESCT of 10.5% to 39% before it reaches your fund.</p></details>
+        <details><summary>Will my pay go down on 1 April 2026?</summary><p>If you were on 3%, yes: your deduction rises by 0.5 percentage points of gross pay. On $70,000 that is $350 a year, or about $29 a month. Your employer's contribution rises by the same amount before ESCT.</p></details>
+        <details><summary>Can I opt out of KiwiSaver?</summary><p>New employees can opt out in the first 56 days. After that you can take a temporary rate reduction or, in limited cases such as reaching 65, stop contributing. Opting out means losing the employer match and the government contribution.</p></details>
+        <details><summary>Is KiwiSaver worth it if I earn over $180,000?</summary><p>The government contribution is gone, but the employer's 3.5% is still free money and the fund is taxed at your prescribed investor rate (up to 28%) rather than your marginal rate. The case is weaker than for someone under the cap, but usually still positive.</p></details>
+        <details><summary>Do I pay tax on the money when I withdraw it?</summary><p>No. Withdrawals from KiwiSaver at 65 are tax-free. The fund pays tax on its investment income along the way at your prescribed investor rate (PIR), which is why the tax rate on the fund matters.</p></details>
+        <details><summary>What happens to my employer's contribution if I take a payment holiday?</summary><p>You can apply for a savings suspension of three months to a year; while it lasts your own contributions stop and employer contributions usually stop too. A temporary rate reduction is different: it keeps you contributing, at 3%, and your employer may follow.</p></details>
+        <details><summary>Does the 3.5% apply to overtime and bonuses?</summary><p>Yes, if the payment is salary or wages. Employer contributions are calculated on gross earnings including overtime and bonuses, and ESCT applies to them.</p></details>
+        <details><summary>How is the ACC levy charged?</summary><p>At 1.75% of earnings up to $156,641 for the year to 31 March 2027, a maximum of $2,741.22. It is collected through PAYE, so the PAYE line on this page already includes it.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sources">
+    <div class="prose">
+      <h2>Sources and method</h2>
+      <ul>
+        <li><a href="https://www.ird.govt.nz/kiwisaver-changes" rel="noopener">Inland Revenue — KiwiSaver changes</a> (19 March 2026): 3.5% from 1 April 2026, 4% from 1 April 2028, temporary rate reduction, 16–17 year olds.</li>
+        <li><a href="https://www.taxpolicy.ird.govt.nz/-/media/project/ir/tp/publications/2025/ac-taxation-budget-measures-act-2025.pdf" rel="noopener">Taxation (Budget Measures) Act 2025 — commentary</a>: the statutory rates, the 25% government contribution capped at $260.72, the $180,000 income limit, the 1 February 2026 application date.</li>
+        <li><a href="https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir300---ir399/ir335/ir335.pdf" rel="noopener">IR335 Employer's guide (September 2026)</a>: PAYE thresholds, ACC levy 1.75% up to $156,641, ESCT tiers.</li>
+        <li><a href="https://www.ird.govt.nz/acclevy" rel="noopener">Inland Revenue — ACC earners' levy rates</a>: 1.75% for 2026–27, maximum $2,741.22.</li>
+        <li><a href="https://www.ird.govt.nz/repaying-my-student-loan-when-i-earn-salary-or-wages" rel="noopener">Inland Revenue — student loan repayments</a>: 12% above $24,128.</li>
+        <li><a href="https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/growing-my-kiwisaver-account/getting-the-kiwisaver-government-contribution" rel="noopener">Inland Revenue — getting the government contribution</a>: age 16–65, $180,000 limit, $1,042.86 contribution for the full $260.72.</li>
+      </ul>
+      <p>Method: PAYE is computed on annual gross at the 2026–27 brackets (10.5% to $15,600; 17.5% to $53,500; 30% to $78,100; 33% to $180,000; 39% above), the ACC levy at 1.75% up to $156,641, the student loan at 12% above $24,128, KiwiSaver on gross, ESCT from the employer contribution tier, and the government contribution at 25% capped at $260.72. Figures are annual and divided by the number of pays. Last checked 4 December 2026.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="cta-card">
+      <h3>More free calculators</h3>
+      <p>Ireland's MyFutureFund, Canada's short-term rental rule, India's 2026 tax regime and the B2B calculators all run the same way: no sign-up, nothing uploaded.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="https://jwrkh0943-ctrl.github.io/">Open the tool lab</a>
+        <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/ie-calc/">Ireland: MyFutureFund</a>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>KiwiSaver Pay Lab</h4>
+        <p class="foot-note">A free, browser-only KiwiSaver and PAYE calculator for New Zealand employees. No accounts, no uploads.</p>
+      </div>
+      <div>
+        <h4>On this page</h4>
+        <ul>
+          <li><a href="#calc">Take-home calculator</a></li>
+          <li><a href="#change">The 3% → 3.5% → 4% ladder</a></li>
+          <li><a href="#rules">Temporary reductions and ESCT</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More from the lab</h4>
+        <ul>
+          <li><a href="https://jwrkh0943-ctrl.github.io/">All tools</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/ie-calc/">FutureFund Lab IE</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/ca-calc/">Maple STR Lab</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/in-calc/">TaxYear Lab IN</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 KiwiSaver Pay Lab. General information only — not tax or financial advice. Rates and thresholds checked 4 December 2026 against Inland Revenue publications. <a href="https://jwrkh0943-ctrl.github.io/privacy.html">Privacy</a> · <a href="privacy.html">Site privacy</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var BRACKETS = [
+    [15600, 0.105],
+    [53500, 0.175],
+    [78100, 0.30],
+    [180000, 0.33],
+    [Infinity, 0.39]
+  ];
+  var ACC_RATE = 0.0175;
+  var ACC_MAX = 156641;
+  var SL_THRESHOLD = 24128;
+  var SL_RATE = 0.12;
+  var GOV_RATE = 0.25;
+  var GOV_MAX = 260.72;
+  var GOV_INCOME_CAP = 180000;
+
+  var ESCT = [
+    [18720, 0.105],
+    [64200, 0.175],
+    [93720, 0.30],
+    [216000, 0.33],
+    [Infinity, 0.39]
+  ];
+
+  function $(id) { return document.getElementById(id); }
+
+  function money(v, dp) {
+    var d = (dp === undefined) ? 0 : dp;
+    return '$' + Number(v).toLocaleString('en-NZ', { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function pct(v, dp) {
+    return (v * 100).toFixed(dp === undefined ? 1 : dp) + '%';
+  }
+
+  function read() {
+    var salary = Math.max(0, Number($('salary').value) || 0);
+    var age = Number($('age').value) || 0;
+    var empRate = Number($('empRate').value);
+    var erSel = $('erRate').value;
+    var erRate;
+    if (erSel === 'match') {
+      erRate = Math.max(0.035, empRate);
+    } else {
+      erRate = Number(erSel);
+    }
+    return {
+      salary: salary,
+      age: age,
+      pays: Number($('freq').value) || 12,
+      empRate: empRate,
+      erRate: erRate,
+      sl: $('sl').checked
+    };
+  }
+
+  function tier(amount, table) {
+    for (var i = 0; i < table.length; i++) {
+      if (amount <= table[i][0]) { return table[i][1]; }
+    }
+    return table[table.length - 1][1];
+  }
+
+  function paye(gross) {
+    var tax = 0, last = 0;
+    for (var i = 0; i < BRACKETS.length; i++) {
+      var cap = BRACKETS[i][0], rate = BRACKETS[i][1];
+      if (gross > last) {
+        tax += (Math.min(gross, cap) - last) * rate;
+      }
+      last = cap;
+      if (gross <= cap) { break; }
+    }
+    return tax;
+  }
+
+  function compute(d) {
+    var payeTax = paye(d.salary);
+    var acc = Math.min(d.salary, ACC_MAX) * ACC_RATE;
+    var ksEmp = d.salary * d.empRate;
+    var sl = d.sl ? Math.max(0, d.salary - SL_THRESHOLD) * SL_RATE : 0;
+
+    var erApplies = d.age >= 16 && d.age < 65;
+    var erGross = erApplies ? d.salary * d.erRate : 0;
+    var esctRate = tier(d.salary + erGross, ESCT);
+    var esct = erGross * esctRate;
+    var erNet = erGross - esct;
+
+    var govApplies = d.age >= 16 && d.age <= 65 && d.salary <= GOV_INCOME_CAP;
+    var gov = govApplies ? Math.min(ksEmp * GOV_RATE, GOV_MAX) : 0;
+
+    var totalDeducted = payeTax + acc + ksEmp + sl;
+    var net = d.salary - totalDeducted;
+    var fundTotal = ksEmp + erNet + gov;
+
+    return {
+      paye: payeTax, acc: acc, ksEmp: ksEmp, sl: sl,
+      erGross: erGross, esct: esct, esctRate: esctRate, erNet: erNet,
+      gov: gov, totalDeducted: totalDeducted, net: net, fundTotal: fundTotal,
+      pays: d.pays, salary: d.salary
+    };
+  }
+
+  function render() {
+    var d = read();
+    var c = compute(d);
+    var per = c.pays;
+    var df = per === 1 ? 0 : 2;
+
+    $('ansNet').textContent = money(c.net / per, df);
+    $('ansText').innerHTML = 'On ' + money(d.salary) + ' gross, ' + money(c.net) + ' a year reaches you and ' +
+      money(c.fundTotal) + ' a year goes into KiwiSaver (' + pct(c.fundTotal / (d.salary || 1)) + ' of gross).';
+
+    $('bigNet').textContent = money(c.net / per, df);
+    $('bigSub').textContent = per === 1 ? 'per year, after PAYE, ACC and KiwiSaver' : 'per pay, after PAYE, ACC and KiwiSaver';
+    $('bigPill').textContent = pct(c.net / (d.salary || 1));
+
+    $('kEmp').textContent = money(c.ksEmp);
+    $('kEr').textContent = money(c.erNet);
+    $('kGov').textContent = money(c.gov);
+    $('kTot').textContent = money(c.fundTotal);
+
+    $('thPer').textContent = per === 1 ? 'Per year' : (per === 52 ? 'Per week' : per === 26 ? 'Per fortnight' : 'Per month');
+    $('rPayePer').textContent = money(c.paye / per, df);
+    $('rPayeYr').textContent = money(c.paye);
+    $('rAccPer').textContent = money(c.acc / per, df);
+    $('rAccYr').textContent = money(c.acc);
+    $('rKsPer').textContent = money(c.ksEmp / per, df);
+    $('rKsYr').textContent = money(c.ksEmp);
+    $('rSlPer').textContent = money(c.sl / per, df);
+    $('rSlYr').textContent = money(c.sl);
+    $('rowSl').hidden = !d.sl;
+    $('rTotPer').textContent = money(c.totalDeducted / per, df);
+    $('rTotYr').textContent = money(c.totalDeducted);
+    $('rNetPer').textContent = money(c.net / per, df);
+    $('rNetYr').textContent = money(c.net);
+
+    $('fEmp').textContent = money(c.ksEmp);
+    $('fEmpPct').textContent = pct(d.empRate, 2);
+    $('fErGross').textContent = money(c.erGross);
+    $('fErPct').textContent = pct(c.salary ? c.erGross / c.salary : 0, 2);
+    $('esctRateTxt').textContent = pct(c.esctRate, 1);
+    $('fEsct').textContent = '−' + money(c.esct);
+    $('fErNet').textContent = money(c.erNet);
+    $('fGov').textContent = money(c.gov);
+    $('fTotal').textContent = money(c.fundTotal);
+    $('fTotalPct').textContent = pct(c.salary ? c.fundTotal / c.salary : 0);
+
+    var note = '';
+    if (d.age >= 65) {
+      note = 'At 65 and over the employer contribution and the government contribution stop. Your own contributions continue if you keep them going.';
+    } else if (d.salary > GOV_INCOME_CAP) {
+      note = 'Your taxable income is above $180,000, so no government contribution is added. The employer contribution still applies.';
+    } else if (d.empRate === 0.03) {
+      note = 'A 3% temporary rate reduction needs Inland Revenue approval. Your employer may match 3% but does not have to.';
+    } else {
+      note = 'At 3.5% your employer must add 3.5% before ESCT. From 1 April 2028 both sides move to 4%.';
+    }
+    $('rateNote').textContent = note;
+
+    window.NZCalc = { compute: compute, read: read, paye: paye, tier: tier };
+  }
+
+  var current = read();
+
+  $('resetBtn').addEventListener('click', function () {
+    $('salary').value = 70000; $('age').value = 35; $('freq').value = '12';
+    $('empRate').value = '0.035'; $('erRate').value = 'match'; $('sl').checked = false;
+    Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (b) {
+      b.classList.toggle('is-on', b.getAttribute('data-v') === '70000');
+    });
+    render();
+  });
+
+  $('copyBtn').addEventListener('click', function () {
+    var d = read(), c = compute(d), per = d.pays, df = per === 1 ? 0 : 2;
+    var lines = [
+      'KiwiSaver — tax year 2026–27',
+      'Gross salary: ' + money(d.salary) + ', age ' + d.age + ', paid ' + per + ' times a year',
+      'Your KiwiSaver: ' + money(c.ksEmp) + '/yr (' + pct(d.empRate) + '); employer before ESCT: ' + money(c.erGross) + '; ESCT ' + pct(c.esctRate) + ': ' + money(c.esct),
+      'Employer after ESCT: ' + money(c.erNet) + '; government: ' + money(c.gov),
+      'Total into fund: ' + money(c.fundTotal) + '/yr',
+      'PAYE (incl. ACC levy): ' + money(c.paye) + '; ACC portion: ' + money(c.acc),
+      'Net pay: ' + money(c.net / per, df) + ' per pay (' + money(c.net) + '/yr)',
+      'Checked 4 Dec 2026 · jwrkh0943-ctrl.github.io/nz-calc/'
+    ];
+    var text = lines.join('\n');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        $('copyBtn').textContent = 'Copied';
+        setTimeout(function () { $('copyBtn').textContent = 'Copy my numbers'; }, 1800);
+      });
+    } else { window.prompt('Copy this', text); }
+  });
+
+  var q = new URLSearchParams(location.search);
+  if (q.get('salary')) $('salary').value = q.get('salary');
+  if (q.get('age')) $('age').value = q.get('age');
+  if (q.get('freq')) $('freq').value = q.get('freq');
+  if (q.get('empRate')) $('empRate').value = q.get('empRate');
+  if (q.get('sl') === '1') $('sl').checked = true;
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (b) {
+    if (b.getAttribute('data-v') === $('salary').value) { b.classList.add('is-on'); }
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (b) {
+    b.addEventListener('click', function () {
+      $('salary').value = b.getAttribute('data-v');
+      Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (x) { x.classList.remove('is-on'); });
+      b.classList.add('is-on');
+      render();
+    });
+  });
+  ['salary', 'age', 'freq', 'empRate', 'erRate', 'sl'].forEach(function (id) {
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+
+  render();
+})();
+</script>
+<script async src="https://jwrkh0943-ctrl.github.io/ga4.js"></script>
+<script src="https://jwrkh0943-ctrl.github.io/report-share.js"
+  data-lang="en"
+  data-report-target="#nzResult"
+  data-cta-href="https://jwrkh0943-ctrl.github.io/"
+  data-cta-label="More free calculators"
+  data-cta-note="No sign-up, browser-only"></script>
+</body>
+</html>
