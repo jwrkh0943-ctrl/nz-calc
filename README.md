@@ -7,4 +7,4 @@ Free, browser-only KiwiSaver and take-home pay calculator for New Zealand employ
 - ESCT tiers, government contribution 25% up to $260.72 (age 16–65, income ≤ $180,000)
 - No data leaves the browser. Sources listed on the page.
 
-Live: https://jwrkh0943-ctrl.github.io/nz-calc/
+Live: https://rulecalc.io/nz-calc/
