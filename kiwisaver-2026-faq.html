@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<title>KiwiSaver 2026: seven questions on the 3.5% rate, ESCT and the government top-up</title>
+<meta name="description" content="Can I stay at 3%? Why does my fund get less than 3.5% from my employer? Who misses out on the $260.72? And when does it go to 4%? Answers from IRD guidance.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#00247d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300247d'/%3E%3Ctext x='32' y='44' font-size='25' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3ENZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+:root{--brand:#00247d;--brand-dark:#00247d;--accent:#c8102e;--accent-soft:#fdeef0}
+@media (prefers-color-scheme:dark){:root{--brand:#9db7e8;--brand-dark:#7f9dd8;--accent:#ffb3bd;--accent-soft:#2b1418}}
+@media(max-width:420px){
+  .result-tbl{font-size:12.4px}
+  .result-tbl th,.result-tbl td{padding:8px 4px}
+  .result-tbl small{font-size:10.6px}
+  .result-tbl td.r{white-space:nowrap}
+  .kpi dd{font-size:16px}
+}
+
+@media(max-width:560px){
+  .result-tbl{table-layout:fixed}
+  .result-tbl th,.result-tbl td{overflow-wrap:anywhere;word-break:break-word}
+  .result-tbl td.r{white-space:normal}
+  .tbl-wrap .srctbl{min-width:480px;font-size:12.4px}
+  .tbl-wrap .srctbl th,.tbl-wrap .srctbl td{padding:7px 6px}
+}
+</style>
+<style>
+/* guide pages: minimal additions, safe on every subsite */
+.g-hero{padding:34px 0 6px}
+.g-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.18;letter-spacing:-.02em;margin:.28em 0 .4em}
+.g-hero .lede{font-size:17px;line-height:1.62;max-width:62ch}
+.g-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.g-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55;display:inline-block}
+.g-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.g-nav a{display:inline-block;font-size:13px;font-weight:650;text-decoration:none;border:1px solid rgba(128,128,128,.4);border-radius:999px;padding:7px 13px;color:inherit}
+.g-nav a[aria-current="page"]{background:rgba(128,128,128,.14);font-weight:800}
+.g-sec{padding:26px 0 8px;border-top:1px solid rgba(128,128,128,.22);margin-top:26px}
+.g-sec h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 .5em}
+.g-sec h3{font-size:17.5px;margin:1.5em 0 .4em}
+.g-sec p,.g-sec li{line-height:1.72;font-size:16px}
+.g-sec p{margin:.7em 0}
+.g-prose{max-width:74ch}
+.g-tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.g-tbl th,.g-tbl td{border:1px solid rgba(128,128,128,.32);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+.g-tbl th{background:rgba(128,128,128,.10);font-weight:750}
+.g-tbl td.r,.g-tbl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.g-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.g-note{border-left:4px solid currentColor;background:rgba(128,128,128,.07);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.65}
+.g-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.g-kv>div{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 14px}
+.g-kv .t{font-size:11.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.g-kv .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.g-kv .n{font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.45}
+.g-faq detail,.g-faq details{border-bottom:1px solid rgba(128,128,128,.25);padding:12px 0}
+.g-faq summary{font-weight:700;cursor:pointer;font-size:16px;line-height:1.45}
+.g-faq details p{margin:.55em 0 0;font-size:15.5px;line-height:1.68}
+.g-src{list-style:none;padding:0;margin:12px 0}
+.g-src li{padding:9px 0 9px 0;border-bottom:1px dashed rgba(128,128,128,.3);font-size:14.5px;line-height:1.6}
+.g-src a{word-break:break-word}
+.g-small{font-size:13px;line-height:1.6;opacity:.82}
+.g-cta{display:inline-block;margin:6px 8px 0 0;padding:11px 18px;border-radius:999px;background:currentColor;text-decoration:none;font-weight:750;font-size:15px}
+.g-cta span{color:#fff;mix-blend-mode:normal}
+.g-step{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+.g-step>li{position:relative;padding:0 0 14px 42px;counter-increment:s;font-size:15.5px;line-height:1.65}
+.g-step>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(128,128,128,.16);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
+</style>
+</head>
+<body>
+
+<a class="skip" href="./#calc">Skip to the calculator</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">NZ</span><span class="full">KiwiSaver Pay Lab</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#calc" aria-current="page">Calculator</a>
+      <a href="./#change" class="opt">What changes</a>
+      <a href="./#rules" class="opt">Rules</a>
+      <a href="./#faq">FAQ</a>
+      <a href="./#sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+<section class="g-hero">
+  <span class="g-eyebrow"><span class="dot"></span>New Zealand · FAQ · Checked 7 December 2026</span>
+  <h1>Seven questions about the 3.5%</h1>
+  <p class="lede">The rate change is simple; the deductions around it are not. These are the questions that come up most often after a April payslip.</p>
+  <nav class="g-nav" aria-label="Guide pages">
+    <a href="./">Calculator</a>
+    <a href="./kiwisaver-2026-guide.html">Guide</a>
+    <a href="./kiwisaver-2026-examples.html">Worked examples</a>
+    <a href="./kiwisaver-2026-faq.html" aria-current="page">FAQ</a>
+  </nav>
+</section>
+
+<section class="g-sec g-prose g-faq" id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details open><summary>Can I keep contributing 3% instead of 3.5%?</summary>
+    <p>Only through a temporary rate reduction, which you apply for. It lasts between three and twelve months, and when it ends your rate resets to the default. Your employer may choose to match the reduction down to 3%, but is not required to. If you are on the default rate, the change to 3.5% happens automatically from 1 April 2026 without any action from you.</p>
+  </details>
+
+  <details><summary>Why does less than 3.5% of my pay arrive from my employer?</summary>
+    <p>Because the employer pays employer superannuation contribution tax (ESCT) on their contribution before it goes into your account. On $70,000 the employer's 3.5% is $2,450, ESCT at 30% takes $735, and $1,715 reaches the fund — 2.45% of your pay. The tax rate depends on your income plus the employer contribution, on a scale from 10.5% to 39%.</p>
+  </details>
+
+  <details><summary>Who misses out on the government contribution?</summary>
+    <p>People with taxable income above $180,000, people under 16, and people not living mainly in New Zealand. The maximum is $260.72 a year and you need to have contributed at least $1,042.86 between 1 July and 30 June to get all of it. Below that you still receive 25 cents for every dollar.</p>
+  </details>
+
+  <details><summary>My pay period covers March and April. Which rate applies?</summary>
+    <p>The new one. The IRD's guidance is explicit that the 3.5% rate applies to all pay days from 1 April, so a pay period that straddles the change is deducted entirely at the new rate. The same rule applied to employers' payroll settings in March 2026.</p>
+  </details>
+
+  <details><summary>When does the rate go to 4%?</summary>
+    <p>On 1 April 2028, for both the default employee rate and the compulsory employer rate. The increase from 3% to 3.5% in April 2026 was the first of two steps announced in Budget 2025.</p>
+  </details>
+
+  <details><summary>Do 16 and 17 year olds get employer contributions now?</summary>
+    <p>Yes, from 1 April 2026, provided the other eligibility requirements are met. Before that, employers were not required to contribute for employees under 18. Existing members in that age group start receiving employer contributions automatically, and they also qualify for the government contribution.</p>
+  </details>
+
+  <details><summary>Is KiwiSaver worth it if I have a student loan?</summary>
+    <p>It depends on the alternative, but the arithmetic is worth knowing. A student loan takes 12% of income above $24,128; KiwiSaver takes 3.5% of all income. On $45,000 the loan repayment is $2,504.64 and the KiwiSaver contribution is $1,575. The contribution buys an employer contribution and a government top-up, so the money is not simply lost — but it is locked away until you are eligible to withdraw.</p>
+  </details>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>From question to number</h2>
+  <p>The <a href="./">calculator</a> shows PAYE, ACC, student loan, your contribution, your employer's contribution after ESCT, the government top-up and the net pay for your salary and age. The <a href="./kiwisaver-2026-examples.html">worked examples</a> cover five salaries, and the <a href="./kiwisaver-2026-guide.html">guide</a> has the rules and official sources.</p>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Can I keep contributing 3% instead of 3.5%?","acceptedAnswer":{"@type":"Answer","text":"Only through a temporary rate reduction, which you apply for. It lasts between three and twelve months, and when it ends your rate resets to the default. Your employer may choose to match the reduction down to 3%, but is not required to. If you are on the default rate, the change to 3.5% happens automatically from 1 April 2026 without any action from you."}},
+    {"@type":"Question","name":"Why does less than 3.5% of my pay arrive from my employer?","acceptedAnswer":{"@type":"Answer","text":"Because the employer pays employer superannuation contribution tax (ESCT) on their contribution before it goes into your account. On $70,000 the employer's 3.5% is $2,450, ESCT at 30% takes $735, and $1,715 reaches the fund — 2.45% of your pay. The tax rate depends on your income plus the employer contribution, on a scale from 10.5% to 39%."}},
+    {"@type":"Question","name":"Who misses out on the government contribution?","acceptedAnswer":{"@type":"Answer","text":"People with taxable income above $180,000, people under 16, and people not living mainly in New Zealand. The maximum is $260.72 a year and you need to have contributed at least $1,042.86 between 1 July and 30 June to get all of it. Below that you still receive 25 cents for every dollar."}},
+    {"@type":"Question","name":"My pay period covers March and April. Which rate applies?","acceptedAnswer":{"@type":"Answer","text":"The new one. The IRD's guidance is explicit that the 3.5% rate applies to all pay days from 1 April, so a pay period that straddles the change is deducted entirely at the new rate. The same rule applied to employers' payroll settings in March 2026."}},
+    {"@type":"Question","name":"When does the rate go to 4%?","acceptedAnswer":{"@type":"Answer","text":"On 1 April 2028, for both the default employee rate and the compulsory employer rate. The increase from 3% to 3.5% in April 2026 was the first of two steps announced in Budget 2025."}},
+    {"@type":"Question","name":"Do 16 and 17 year olds get employer contributions now?","acceptedAnswer":{"@type":"Answer","text":"Yes, from 1 April 2026, provided the other eligibility requirements are met. Before that, employers were not required to contribute for employees under 18. Existing members in that age group start receiving employer contributions automatically, and they also qualify for the government contribution."}},
+    {"@type":"Question","name":"Is KiwiSaver worth it if I have a student loan?","acceptedAnswer":{"@type":"Answer","text":"It depends on the alternative, but the arithmetic is worth knowing. A student loan takes 12% of income above $24,128; KiwiSaver takes 3.5% of all income. On $45,000 the loan repayment is $2,504.64 and the KiwiSaver contribution is $1,575. The contribution buys an employer contribution and a government top-up, so the money is not simply lost — but it is locked away until you are eligible to withdraw."}}
+  ]
+}
+</script>
+</div>
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>KiwiSaver Pay Lab</h4>
+        <p class="foot-note">A free, browser-only KiwiSaver and PAYE calculator for New Zealand employees. No accounts, no uploads.</p>
+      </div>
+      <div>
+        <h4>On this page</h4>
+        <ul>
+          <li><a href="#calc">Take-home calculator</a></li>
+          <li><a href="#change">The 3% → 3.5% → 4% ladder</a></li>
+          <li><a href="#rules">Temporary reductions and ESCT</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More from the lab</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">All tools</a></li>
+          <li><a href="https://rulecalc.io/ie-calc/">FutureFund Lab IE</a></li>
+          <li><a href="https://rulecalc.io/ca-calc/">Maple STR Lab</a></li>
+          <li><a href="https://rulecalc.io/in-calc/">TaxYear Lab IN</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 KiwiSaver Pay Lab. General information only — not tax or financial advice. Rates and thresholds checked 4 December 2026 against Inland Revenue publications. <a href="https://rulecalc.io/privacy.html">Privacy</a> · <a href="privacy.html">Site privacy</a></p>
+  </div>
+<p class="rc-shop" style="margin:16px 0 0;font:inherit;line-height:1.6;opacity:.9"><a href="https://7118239603124.gumroad.com/" target="_blank" rel="sponsored noopener" style="color:inherit">Kits &amp; printable books in our shop</a><span style="opacity:.7"> · Gumroad</span></p>
+  <nav class="rc-legal" data-rc-legal="1" aria-label="Site information" style="margin:18px 0 0;padding-top:12px;font-size:13.5px;line-height:1.9"><a href="https://rulecalc.io/en/about.html">About</a> &middot; <a href="https://rulecalc.io/en/terms.html">Terms</a> &middot; <a href="https://rulecalc.io/en/contact.html">Contact</a></nav>
+</footer>
+</body>
+</html>
